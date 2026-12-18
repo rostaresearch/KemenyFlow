@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kemenyflow"
+version = "0.1.0"
+description = "Coarse-graining kinetic networks by exact greedy search and learned escape"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [
+  { name = "Pedro J. Buigues" },
+  { name = "Amine Sehli" },
+  { name = "Edina Rosta" },
+]
+keywords = ["markov-state-models", "kinetic-networks", "coarse-graining", "kemeny"]
+dependencies = [
+  "numpy>=1.24",
+  "scipy>=1.12",
+]
+
+[project.optional-dependencies]
+ml = ["torch>=2.0", "scikit-learn>=1.3", "tqdm>=4.65"]
+amg = ["pyamg>=5.0"]
+plot = ["matplotlib>=3.7", "networkx>=3.2"]
+
+[project.scripts]
+kemenyflow = "kemenyflow.cli:main"
+
+[project.urls]
+Repository = "https://github.com/rostaresearch/KemenyFlow"
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,130 @@
+{
+ "fip35": {
+  "description": "FiP35 WW domain, 160 microstates, 6 macrostates. MSM built from the MEMnets WW-domain distance trajectories (Zenodo 10.5281/zenodo.15267362).",
+  "n_states": 160,
+  "n_clusters": 6,
+  "kemenyflow": {
+   "initializer": "full_commute",
+   "n_landmarks": 6,
+   "greedy_max_moves": 10000,
+   "max_dense_memory_bytes": 4294967296,
+   "solver_tolerance": 1e-08,
+   "noise_scale": 0.4,
+   "n_attempts": 80,
+   "n_outer": 10,
+   "flow_steps": 50,
+   "feature_random_state": 0
+  },
+  "tau2flow": {
+   "initializer": "agglo_commute",
+   "n_landmarks": 40,
+   "max_sweeps": 100,
+   "max_moves": 10000,
+   "min_cluster_population": 0.0,
+   "noise_scale": 0.2,
+   "flow_steps": 20,
+   "n_attempts": 16,
+   "n_outer": 2,
+   "proposals_to_polish": 1
+  },
+  "source_hashes": {
+   "transition_sha256_of_csr_data": "74a998f2427b17036efde84e44d7936989b64aac4d15305572e202d1c1a33d61"
+  }
+ },
+ "pentapeptide": {
+  "description": "Pentapeptide, 250 microstates, 5 macrostates. MSM from the PyEMMA pentapeptide example.",
+  "n_states": 250,
+  "n_clusters": 5,
+  "kemenyflow": {
+   "initializer": "landmark_commute",
+   "n_landmarks": 40,
+   "greedy_max_moves": 10000,
+   "max_dense_memory_bytes": 4294967296,
+   "solver_tolerance": 1e-08,
+   "noise_scale": 0.4,
+   "n_attempts": 80,
+   "n_outer": 10,
+   "flow_steps": 50,
+   "feature_random_state": 0
+  },
+  "tau2flow": {
+   "initializer": "agglo_commute",
+   "n_landmarks": 40,
+   "max_sweeps": 100,
+   "max_moves": 10000,
+   "min_cluster_population": 0.0,
+   "noise_scale": 0.2,
+   "flow_steps": 20,
+   "n_attempts": 16,
+   "n_outer": 2,
+   "proposals_to_polish": 1
+  },
+  "source_hashes": {
+   "transition_sha256_of_csr_data": "b8edcef680edbb37a3d74f5f992055aed66e6a19c6cc685a0050125fbb8faca0"
+  }
+ },
+ "ntl9": {
+  "description": "NTL9, 1,199 microstates, 7 macrostates. Reference MSM of the HTMD protein thermodynamics data (doi 10.1038/s41467-023-41343-1).",
+  "n_states": 1199,
+  "n_clusters": 7,
+  "kemenyflow": {
+   "initializer": "full_commute",
+   "n_landmarks": 7,
+   "greedy_max_moves": 10000,
+   "max_dense_memory_bytes": 4294967296,
+   "solver_tolerance": 1e-08,
+   "noise_scale": 0.4,
+   "n_attempts": 80,
+   "n_outer": 10,
+   "flow_steps": 50,
+   "feature_random_state": 0
+  },
+  "tau2flow": {
+   "initializer": "agglo_commute",
+   "n_landmarks": 40,
+   "max_sweeps": 100,
+   "max_moves": 10000,
+   "min_cluster_population": 0.0,
+   "noise_scale": 0.2,
+   "flow_steps": 20,
+   "n_attempts": 12,
+   "n_outer": 2,
+   "proposals_to_polish": 1
+  },
+  "source_hashes": {
+   "transition_sha256_of_csr_data": "830c6f19a8c25a365f94cfa544f82152e1399cc96910c179cc0c9832ec2d89af"
+  }
+ },
+ "hp35": {
+  "description": "Villin headpiece HP35 (Nle/Nle), 4,000 microstates, 10 macrostates. MSM built from the contact distances of the D. E. Shaw Research simulation (Piana, Lindorff-Larsen and Shaw, PNAS 2012, doi 10.1073/pnas.1201811109) as distributed in github.com/moldyn/HP35-DESRES.",
+  "n_states": 4000,
+  "n_clusters": 10,
+  "kemenyflow": {
+   "initializer": "full_commute",
+   "n_landmarks": 10,
+   "greedy_max_moves": 10000,
+   "max_dense_memory_bytes": 4294967296,
+   "solver_tolerance": 1e-08,
+   "noise_scale": 0.25,
+   "n_attempts": 80,
+   "n_outer": 10,
+   "flow_steps": 50,
+   "feature_random_state": 0
+  },
+  "tau2flow": {
+   "initializer": "agglo_commute",
+   "n_landmarks": 64,
+   "max_sweeps": 100,
+   "max_moves": 10000,
+   "min_cluster_population": 0.0,
+   "noise_scale": 0.15,
+   "flow_steps": 15,
+   "n_attempts": 16,
+   "n_outer": 2,
+   "proposals_to_polish": 1
+  },
+  "source_hashes": {
+   "transition_sha256_of_csr_data": "279fa340eea4b0953bb034a5002f5c67c66741eb52edd4aaebc7fdb6c27ca267"
+  }
+ }
+}
